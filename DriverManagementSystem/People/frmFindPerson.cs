@@ -1,0 +1,43 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace DriverManagementSystem.People
+{
+    public partial class FindPerson : Form
+    {
+
+        // Declare a delegate
+        public delegate void DataBackEventHandler(object sender, int PersonID);
+
+        // Declare an event using the delegate
+        public event DataBackEventHandler DataBack;
+        public FindPerson()
+        {
+            InitializeComponent();
+        }
+        
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+
+            // Trigger the event to send data back to the caller form.
+            DataBack?.Invoke(this, ctrlPersonCardWithFilter1.PersonID);
+
+            this.Close();
+        }
+
+        private void frmFindPerson_Load(object sender, FormClosedEventArgs e)
+        {
+            DataBack?.Invoke(this, ctrlPersonCardWithFilter1.PersonID);
+        }
+
+        
+    }
+}

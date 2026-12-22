@@ -1,0 +1,12 @@
+C:\Dev\DVLD1_DataAccess\bin\Debug\DVLD1_DataAccess.dll
+C:\Dev\DVLD1_DataAccess\bin\Debug\DVLD1_DataAccess.pdb
+C:\Dev\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.csproj.AssemblyReference.cache
+C:\Dev\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.csproj.CoreCompileInputs.cache
+C:\Dev\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.dll
+C:\Dev\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.pdb
+C:\Users\delmx\source\repos\DVLD1_DataAccess\bin\Debug\DVLD1_DataAccess.dll
+C:\Users\delmx\source\repos\DVLD1_DataAccess\bin\Debug\DVLD1_DataAccess.pdb
+C:\Users\delmx\source\repos\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.csproj.AssemblyReference.cache
+C:\Users\delmx\source\repos\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\delmx\source\repos\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.dll
+C:\Users\delmx\source\repos\DVLD1_DataAccess\obj\Debug\DVLD1_DataAccess.pdb
